@@ -9,7 +9,7 @@ local BRAND_NAME = "Helium Hub"
 
 -- floating icon image. put your decal id here (rbxassetid://ID, or just the number).
 -- upload the png in Roblox Creator Dashboard > Decals, copy the id.
-local FLOATING_ICON_IMAGE = "rbxassetid://121512369417968"
+local FLOATING_ICON_IMAGE = "rbxassetid://115786681421385"
 
 local COLORS = {
     -- Original black dark theme; only layout outlines/dividers use charcoal gray.
